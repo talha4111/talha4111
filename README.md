@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  <b>Kocaeli Üniversitesi Bilgisayar Mühendisliği</b> öğrencisiyim. <b>Yapay Zeka & Makine Öğrenmesi (Multimodal RAG, Computer Vision, Zaman Serileri)</b>, <b>Kantitatif Finans & Algoritmik Sistemler</b> ve <b>Modern Web/Mobil Uygulama Mimarileri (Python, TypeScript, React, Java, C)</b> üzerine uçtan uca üretim seviyesinde projeler geliştiriyorum.
+  <b>Kocaeli Üniversitesi Bilgisayar Mühendisliği</b> öğrencisiyim. <b>Yapay Zeka & Makine Öğrenmesi (Multimodal RAG, Computer Vision, Zaman Serileri)</b>, <b>Kantitatif Finans & Algoritmik Sistemler</b> ve <b>Modern Web/Mobil Uygulama Mimarileri (Python, TypeScript, React, C++20, Java, C)</b> üzerine uçtan uca üretim seviyesinde projeler geliştiriyorum.
 </p>
 
 <div align="center">
@@ -23,7 +23,7 @@
 ### 🛠️ Teknoloji Yığını & Mühendislik Araçları
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,c,java,react,vite,tailwind,flask,html,css" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,cpp,c,cmake,java,react,vite,tailwind,flask,html,css" />
   <br>
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,scikitlearn,sqlite,postgres,androidstudio,git,github,githubactions,linux" />
 </p>
@@ -35,6 +35,7 @@
 | Proje | Alan & Mimari | Temel Teknolojiler |
 | :--- | :--- | :--- |
 | 📈 **[StockPredictionPro](https://github.com/talha4111/StockPredictionPro)** | **Çift Motorlu (Binance Kripto & Borsa) AI Trading, Tekil Hisse Analizi & 10 Sayfalık FinTech Platformu**<br/>**1) Kripto (QuantBot):** Binance Futures (CCXT) üzerinde emir defteri dengesizliği (OB_Imbalance), Funding Rate, Open Interest ve CHOP/ADX filtreleriyle çalışan sembol bazlı **XGBoost** & **Optuna** emir/risk motoru.<br/>**2) Borsa:** Tekil Hisse Röntgeni & Yatırım Komitesi, Faktör Çatışma Dedektörü, 4-Sütunlu Faktör Motoru (SEC EDGAR PIT), 2.837 olayda kalibre edilmiş Triple-Barrier AI ve TOTP 2FA + WAF korumalı 10 sayfalık Streamlit platformu. | `Python` `Streamlit` `XGBoost` `Scikit-Learn` `QuantConnect` `SEC EDGAR` `SQLite` `2FA/WAF` |
+| 🤖 **[RoverFleet MAPF (rover-fleet-mapf)](https://github.com/talha4111/rover-fleet-mapf)** | **Bağımlılıksız C++20 Çoklu Robot Yol Planlama (MAPF) Motoru & Canlı Telemetri Paneli**<br/>Conflict-Based Search (CBS), Öncelikli Space-Time A\*, yetenek-farkındalıklı kabul edilebilir A\* (Dijkstra'ya kıyasla %78.8 / 4.73x daha az düğüm genişletme) ve Dijkstra çözücülerini kıyaslayan; 5 robot gövdesi × 9 tehlikeli zemin, balistik buz kayması (`sweptCells`) çarpışma koruması, kısıtlı bataryalı güneş şarj istasyonu rotalama, ham Winsock2/POSIX HTTP/JSON sunucusu, çift dilli (EN/TR) Canvas paneli, 152 CTest doğrulaması ve Ubuntu/Windows CI içeren sistem mühendisliği projesi. | `C++20` `CMake` `CBS / Space-Time A*` `Winsock2 / POSIX` `HTML5 Canvas` `CTest (152)` `GitHub Actions` |
 | 🥗 **[Makro Takip (sporproje)](https://github.com/talha4111/sporproje)** | **AI Vision Sporcu Beslenme, Makro Açığı Çözücü & Offline-First PWA / Android Uygulaması**<br/>Tabak fotoğrafından Gemini 2.5 Flash Vision ile porsiyon gramajı tahmin eden, deterministik matematiksel makro açığı çözücü (`solveMacroGap`), Open Food Facts barkod sağlık radarı (NOVA/Nutri-Score) ve IndexedDB yerel veritabanı içeren mobil uygulama. | `React 19` `TypeScript` `Tailwind 4` `Gemini Vision` `Dexie.js` `Zustand` `Capacitor 8` |
 | 🧠 **[EduBrain-AI](https://github.com/talha4111/EduBrain-AI)** | **Multimodal Vision & ChromaDB Vektör Veritabanı Destekli RAG Eğitim Asistanı**<br/>Çok sayfalı PDF ve el yazısı ders notu görsellerini Gemini 2.0 Flash Vision ile yapılandırılmış Markdown'a dönüştüren, hibrit metin parçalama ve ChromaDB ile kaynak referanslı yanıtlar üreten asistan. | `Python` `LangChain` `ChromaDB` `Gemini 2.0 Vision` `Streamlit` `Poppler` |
 | 📚 **[LingoReader AI (LingoProje)](https://github.com/talha4111/LingoProje)** | **Gerçek Zamanlı SSE Streaming AI Öğretmen & YouTube Whisper Karaoke Platformu**<br/>OpenAI Whisper ve `yt-dlp` ile YouTube videolarından milisaniye hassasiyetinde karaoke transkripti çıkaran, Gemini 2.5 Flash SSE streaming öğretmen ve interaktif PDF/hikaye okuyucu içeren dil platformu. | `Python` `Flask SSE` `OpenAI Whisper` `Gemini 2.5` `JavaScript SPA` `PDF.js` |
