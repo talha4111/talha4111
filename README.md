@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  <b>Kocaeli Üniversitesi Bilgisayar Mühendisliği</b> öğrencisiyim. <b>Yapay Zeka & Makine Öğrenmesi (Multimodal/Hibrit RAG, MCP, Computer Vision, Zaman Serileri)</b>, <b>Kantitatif Finans & Algoritmik Sistemler</b> ve <b>Modern Web/Mobil Uygulama Mimarileri (Python, TypeScript, React, C++20, Java, C)</b> üzerine uçtan uca üretim seviyesinde projeler geliştiriyorum.
+  <b>Kocaeli Üniversitesi Bilgisayar Mühendisliği</b> öğrencisiyim. <b>Yapay Zeka & Makine Öğrenmesi (Multimodal/Hibrit RAG, LLMOps & MCP, Computer Vision, Zaman Serileri)</b>, <b>Kantitatif Finans & Algoritmik Sistemler</b> ve <b>Modern Web/Mobil Uygulama Mimarileri (Python, TypeScript, React, C++20, Java, C)</b> üzerine uçtan uca üretim seviyesinde projeler geliştiriyorum.
 </p>
 
 <div align="center">
@@ -23,7 +23,7 @@
 ### 🛠️ Teknoloji Yığını & Mühendislik Araçları
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,cpp,c,cmake,java,react,vite,tailwind,flask,html,css" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,cpp,c,cmake,java,react,vite,tailwind,fastapi,flask,docker,html,css" />
   <br>
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,scikitlearn,sqlite,postgres,androidstudio,git,github,githubactions,linux" />
 </p>
@@ -35,6 +35,7 @@
 | Proje | Alan & Mimari | Temel Teknolojiler |
 | :--- | :--- | :--- |
 | 📈 **[StockPredictionPro](https://github.com/talha4111/StockPredictionPro)** | **Çift Motorlu (Binance Kripto & Borsa) AI Trading, Tekil Hisse Analizi & 10 Sayfalık FinTech Platformu**<br/>**1) Kripto (QuantBot):** Binance Futures (CCXT) üzerinde emir defteri dengesizliği (OB_Imbalance), Funding Rate, Open Interest ve CHOP/ADX filtreleriyle çalışan sembol bazlı **XGBoost** & **Optuna** emir/risk motoru.<br/>**2) Borsa:** Tekil Hisse Röntgeni & Yatırım Komitesi, Faktör Çatışma Dedektörü, 4-Sütunlu Faktör Motoru (SEC EDGAR PIT), 2.837 olayda kalibre edilmiş Triple-Barrier AI ve TOTP 2FA + WAF korumalı 10 sayfalık Streamlit platformu. | `Python` `Streamlit` `XGBoost` `Scikit-Learn` `QuantConnect` `SEC EDGAR` `SQLite` `2FA/WAF` |
+| 🛡️ **[TruthGate](https://github.com/talha4111/TruthGate)** | **Kurumsal AI / RAG Doğruluk Sınavı, Halüsinasyon Regresyonu & CI/CD Sürüm Kapısı Platformu**<br/>E-ticaret, bankacılık (SPK/MASAK) ve telekom/sigorta dokümanlarından 5 tuzak kategorisinde otomatik sınav üreten; 3 katmanlı yargıç (deterministik sayısal halüsinasyon, PII/prompt-injection engeli, cümle düzeyi kaynak sadakati), sıfır bağımlılıklı Okapi BM25+RRF getirici, A/B Arena (`v1 vs v2` / Gemini / OpenAI / Groq / Ollama), eşik altında `exit code 1` ile PR bloklayan CLI/GitHub Actions kapısı, FastAPI karanlık tema paneli, Docker ve 27 Pytest testi içeren LLMOps platformu. | `Python` `FastAPI` `Pydantic v2` `LLMOps / Guardrails` `BM25 + RRF` `SQLite` `Docker` `Pytest (27)` `GitHub Actions` |
 | 🤖 **[RoverFleet MAPF (rover-fleet-mapf)](https://github.com/talha4111/rover-fleet-mapf)** | **Bağımlılıksız C++20 Çoklu Robot Yol Planlama (MAPF) Motoru & Canlı Telemetri Paneli**<br/>Conflict-Based Search (CBS), Öncelikli Space-Time A\*, yetenek-farkındalıklı kabul edilebilir A\* (Dijkstra'ya kıyasla %78.8 / 4.73x daha az düğüm genişletme) ve Dijkstra çözücülerini kıyaslayan; 5 robot gövdesi × 9 tehlikeli zemin, balistik buz kayması (`sweptCells`) çarpışma koruması, kısıtlı bataryalı güneş şarj istasyonu rotalama, ham Winsock2/POSIX HTTP/JSON sunucusu, çift dilli (EN/TR) Canvas paneli, 152 CTest doğrulaması ve Ubuntu/Windows CI içeren sistem mühendisliği projesi. | `C++20` `CMake` `CBS / Space-Time A*` `Winsock2 / POSIX` `HTML5 Canvas` `CTest (152)` `GitHub Actions` |
 | 🥗 **[Makro Takip (sporproje)](https://github.com/talha4111/sporproje)** | **AI Vision Sporcu Beslenme, Makro Açığı Çözücü & Offline-First PWA / Android Uygulaması**<br/>Tabak fotoğrafından Gemini 2.5 Flash Vision ile porsiyon gramajı tahmin eden, deterministik makro açığı çözücü (`solveMacroGap`), API anahtarını istemciden gizleyen Netlify serverless Gemini proxy, Open Food Facts barkod sağlık radarı (NOVA/Nutri-Score), DST/artık yıl güvenli tarih ve NaN-korumalı BMR/TDEE hesapları ile 43 Vitest testiyle doğrulanmış mobil uygulama. | `React 19` `TypeScript` `Tailwind 4` `Gemini Vision` `Netlify Functions` `Dexie.js` `Capacitor 8` `Vitest (43)` |
 | 🧠 **[EduBrain-AI](https://github.com/talha4111/EduBrain-AI)** | **Hibrit Arama (BM25 + RRF), Grounding Değerlendirmesi & MCP Sunuculu Kurumsal Multimodal RAG Asistanı**<br/>PDF, görsel ve el yazısı notları Gemini Vision ile Markdown'a dönüştüren; ChromaDB semantik + Okapi BM25 sonuçlarını Reciprocal Rank Fusion ile birleştiren, çoklu çalışma alanı + SHA-256 tekilleştirme, Grounding Skoru (0-100%) / atıf kapsamı / düşük alakada yanıt reddi yapan değerlendirici ve AI ajanlarına 3 araç sunan stdio MCP sunucusu içeren asistan. | `Python` `Gemini Vision` `ChromaDB` `BM25 + RRF` `MCP` `Streamlit` `Docker` `Pytest` |
