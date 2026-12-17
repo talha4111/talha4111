@@ -1,49 +1,64 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=230&section=header&text=Talha%20G%C3%BCrler&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Engineering%20%7C%20AI%2FML%20%E2%80%A2%20Quantitative%20FinTech%20%E2%80%A2%20Full-Stack%20Developer&descAlignY=58&descSize=18" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=220&section=header&text=Talha%20G%C3%BCrler&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Systems%20%26%20LLMOps%20%E2%80%A2%20MCP%20Tooling%20%E2%80%A2%20Quantitative%20FinTech%20%E2%80%A2%20C%2B%2B20&descAlignY=58&descSize=17" width="100%" alt="Talha Gürler Header Banner" />
 </div>
 
 <p align="center">
-  <b>Kocaeli Üniversitesi Bilgisayar Mühendisliği</b> öğrencisiyim. <b>Yapay Zeka & Makine Öğrenmesi (Multimodal/Hibrit RAG, LLMOps & MCP, Computer Vision, Zaman Serileri)</b>, <b>Kantitatif Finans & Algoritmik Sistemler</b> ve <b>Modern Web/Mobil Uygulama Mimarileri (Python, TypeScript, React, C++20, Java, C)</b> üzerine uçtan uca üretim seviyesinde projeler geliştiriyorum.
+  Computer Engineering student at <b>Kocaeli University</b> building production-grade <b>AI Systems & LLMOps</b> (MCP servers, hallucination CI/CD gates, hybrid RAG), <b>Quantitative FinTech platforms</b>, and <b>low-latency systems</b> in Python, C++20, TypeScript/React, and Java.
 </p>
 
-<div align="center">
-  <a href="https://talha4111.github.io" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolyo_Web_Sitem-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" />
-  </a>
-  <a href="mailto:talhagurler11@gmail.com">
-    <img src="https://img.shields.io/badge/E--Posta-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://talha4111.github.io/Talha_Gurler_CV_TR.pdf" target="_blank"><img src="https://img.shields.io/badge/CV_İndir_(TR_PDF)-10B981?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV TR" /></a> <a href="https://talha4111.github.io/Talha_Gurler_CV_EN.pdf" target="_blank"><img src="https://img.shields.io/badge/Resume_(EN_PDF)-2563EB?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV EN" /></a> <a href="https://www.linkedin.com/in/talha-g%C3%BCrler-919b4b284" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</div>
-
-<br/>
-
-### 🛠️ Teknoloji Yığını & Mühendislik Araçları
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,cpp,c,cmake,java,react,vite,tailwind,fastapi,flask,docker,html,css" />
-  <br>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,scikitlearn,sqlite,postgres,androidstudio,git,github,githubactions,linux" />
+  <a href="https://www.linkedin.com/in/talha-gurler" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="28" alt="LinkedIn" /></a>
+  <a href="https://talha4111.github.io" target="_blank"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" height="28" alt="Portfolio" /></a>
+  <a href="https://talha4111.github.io/Talha_Gurler_CV_EN.pdf" target="_blank"><img src="https://img.shields.io/badge/Resume_(EN)-2563EB?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" height="28" alt="Resume EN" /></a>
+  <a href="https://talha4111.github.io/Talha_Gurler_CV_TR.pdf" target="_blank"><img src="https://img.shields.io/badge/CV_(TR)-10B981?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" height="28" alt="CV TR" /></a>
+  <a href="https://dev.to/talha4111" target="_blank"><img src="https://img.shields.io/badge/DEV.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" height="28" alt="DEV.to" /></a>
+  <a href="mailto:talhagurler11@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="28" alt="Email" /></a>
 </p>
 
 ---
 
-### 🚀 Öne Çıkan Mühendislik Projelerim
+### 🏆 Featured Recognition & Live Ecosystem
 
-| Proje | Alan & Mimari | Temel Teknolojiler |
+- **Tencent Cloud Official Showcase (1 of First 5 Developer Projects):** [`StockPredictionPro`](https://github.com/talha4111/StockPredictionPro) was selected by the Tencent Cloud team and adapted into an interactive MU FIFO cost-basis demo on **[Tencent Cloud's WorkBuddy Builder Showcase](https://www.tencentcloud.com/act/pro/workbuddy-builder-showcase?lang=en#wb-github)**.
+- **Glama MCP Directory (`v1.1.0` Verified · 83% Discovery Score):** `stockpredictionpro-quant` passed Glama's automated container inspection & schema quality checks — **[View Live MCP Listing](https://glama.ai/mcp/servers/talha4111/StockPredictionPro)**.
+- **Technical Writing (DEV.to):** **[How I Built a 3-Layer CI/CD Quality Gate to Catch RAG Hallucinations Before Deploy (TruthGate)](https://dev.to/talha4111/how-i-built-a-3-layer-cicd-quality-gate-to-catch-rag-hallucinations-before-deploy-truthgate-13kh)**.
+
+---
+
+### 🚀 Flagship Projects
+
+| Project | Architecture & Measured Impact | Core Stack |
 | :--- | :--- | :--- |
-| 📈 **[StockPredictionPro](https://github.com/talha4111/StockPredictionPro)** | **Çift Motorlu (Binance Kripto & Borsa) AI Trading, Tekil Hisse Analizi & 10 Sayfalık FinTech Platformu**<br/>**1) Kripto (QuantBot):** Binance Futures (CCXT) üzerinde emir defteri dengesizliği (OB_Imbalance), Funding Rate, Open Interest ve CHOP/ADX filtreleriyle çalışan sembol bazlı **XGBoost** & **Optuna** emir/risk motoru.<br/>**2) Borsa:** Tekil Hisse Röntgeni & Yatırım Komitesi, Faktör Çatışma Dedektörü, 4-Sütunlu Faktör Motoru (SEC EDGAR PIT), 2.837 olayda kalibre edilmiş Triple-Barrier AI ve TOTP 2FA + WAF korumalı 10 sayfalık Streamlit platformu. | `Python` `Streamlit` `XGBoost` `Scikit-Learn` `QuantConnect` `SEC EDGAR` `SQLite` `2FA/WAF` |
-| 🛡️ **[TruthGate](https://github.com/talha4111/TruthGate)** | **Kurumsal AI / RAG Doğruluk Sınavı, Halüsinasyon Regresyonu & CI/CD Sürüm Kapısı Platformu**<br/>E-ticaret, bankacılık (SPK/MASAK) ve telekom/sigorta dokümanlarından 5 tuzak kategorisinde otomatik sınav üreten; 3 katmanlı yargıç (deterministik sayısal halüsinasyon, PII/prompt-injection engeli, cümle düzeyi kaynak sadakati), sıfır bağımlılıklı Okapi BM25+RRF getirici, A/B Arena (`v1 vs v2` / Gemini / OpenAI / Groq / Ollama), eşik altında `exit code 1` ile PR bloklayan CLI/GitHub Actions kapısı, FastAPI karanlık tema paneli, Docker ve 27 Pytest testi içeren LLMOps platformu. | `Python` `FastAPI` `Pydantic v2` `LLMOps / Guardrails` `BM25 + RRF` `SQLite` `Docker` `Pytest (27)` `GitHub Actions` |
-| 🤖 **[RoverFleet MAPF (rover-fleet-mapf)](https://github.com/talha4111/rover-fleet-mapf)** | **Bağımlılıksız C++20 Çoklu Robot Yol Planlama (MAPF) Motoru & Canlı Telemetri Paneli**<br/>Conflict-Based Search (CBS), Öncelikli Space-Time A\*, yetenek-farkındalıklı kabul edilebilir A\* (Dijkstra'ya kıyasla %78.8 / 4.73x daha az düğüm genişletme) ve Dijkstra çözücülerini kıyaslayan; 5 robot gövdesi × 9 tehlikeli zemin, balistik buz kayması (`sweptCells`) çarpışma koruması, kısıtlı bataryalı güneş şarj istasyonu rotalama, ham Winsock2/POSIX HTTP/JSON sunucusu, çift dilli (EN/TR) Canvas paneli, 152 CTest doğrulaması ve Ubuntu/Windows CI içeren sistem mühendisliği projesi. | `C++20` `CMake` `CBS / Space-Time A*` `Winsock2 / POSIX` `HTML5 Canvas` `CTest (152)` `GitHub Actions` |
-| 🥗 **[Makro Takip (sporproje)](https://github.com/talha4111/sporproje)** | **AI Vision Sporcu Beslenme, Makro Açığı Çözücü & Offline-First PWA / Android Uygulaması**<br/>Tabak fotoğrafından Gemini 2.5 Flash Vision ile porsiyon gramajı tahmin eden, deterministik makro açığı çözücü (`solveMacroGap`), API anahtarını istemciden gizleyen Netlify serverless Gemini proxy, Open Food Facts barkod sağlık radarı (NOVA/Nutri-Score), DST/artık yıl güvenli tarih ve NaN-korumalı BMR/TDEE hesapları ile 43 Vitest testiyle doğrulanmış mobil uygulama. | `React 19` `TypeScript` `Tailwind 4` `Gemini Vision` `Netlify Functions` `Dexie.js` `Capacitor 8` `Vitest (43)` |
-| 🧠 **[EduBrain-AI](https://github.com/talha4111/EduBrain-AI)** | **Hibrit Arama (BM25 + RRF), Grounding Değerlendirmesi & MCP Sunuculu Kurumsal Multimodal RAG Asistanı**<br/>PDF, görsel ve el yazısı notları Gemini Vision ile Markdown'a dönüştüren; ChromaDB semantik + Okapi BM25 sonuçlarını Reciprocal Rank Fusion ile birleştiren, çoklu çalışma alanı + SHA-256 tekilleştirme, Grounding Skoru (0-100%) / atıf kapsamı / düşük alakada yanıt reddi yapan değerlendirici ve AI ajanlarına 3 araç sunan stdio MCP sunucusu içeren asistan. | `Python` `Gemini Vision` `ChromaDB` `BM25 + RRF` `MCP` `Streamlit` `Docker` `Pytest` |
-| 📚 **[LingoReader AI (LingoProje)](https://github.com/talha4111/LingoProje)** | **Gerçek Zamanlı SSE Streaming AI Öğretmen & YouTube Whisper Karaoke Platformu**<br/>OpenAI Whisper ve `yt-dlp` ile YouTube videolarından milisaniye hassasiyetinde karaoke transkripti çıkaran, Gemini 2.5 Flash SSE streaming öğretmen ve interaktif PDF/hikaye okuyucu içeren dil platformu. | `Python` `Flask SSE` `OpenAI Whisper` `Gemini 2.5` `JavaScript SPA` `PDF.js` |
-| ⚙️ **[PROLAB1](https://github.com/talha4111/PROLAB1)** | **Konum Değişim Maliyetli Çoklu Teknisyen Görev Zamanlama Simülatörü**<br/>SJF, Priority, Round Robin ve %15.0 daha hızlı tamamlanma süresi (%96.76 verimlilik) sağlayan özgün iş yükü dengeleme algoritması (`gorev_sec_ozgun`) ile deterministik zaman yolculuğu (`zamana_git`) içeren modüler simülatör. | `C (C99)` `GCC` `OS Scheduling` `Heuristic Optimization` `State Machine` |
-| 📊 **[Sales Predictor (prolab2)](https://github.com/talha4111/prolab2)** | **Saf Java ile Sıfırdan KNN ve CART Karar Ağacı (Gini Impurity) Tahmin Platformu**<br/>Harici ML kütüphanesi kullanmadan sıfırdan Öklid mesafeli PriorityQueue KNN ve Gini Impurity Karar Ağacı gerçekleyen, Apache POI ve `SwingWorker` destekli masaüstü analiz uygulaması. | `Java 11+` `Java Swing` `Apache POI` `KNN` `CART Decision Tree` `OOP` |
-| 🗄️ **[JSON-to-SQL Converter (prolab3)](https://github.com/talha4111/prolab3)** | **Şemasız JSON Verilerini 3NF İlişkisel SQLite Veritabanına Dönüştüren Otonom Araç**<br/>Derinlemesine iç içe geçmiş (nested) JSON belgelerini özyineli olarak analiz edip Primary/Foreign Key bağlantılı 3NF SQLite tablolarına normalize eden 9 modüllü masaüstü uygulaması. | `Python` `PyQt5` `SQLite` `3NF Normalization` `Recursive Parser` |
-| 🚄 **[TCDD YHT Ticket Bot](https://github.com/talha4111/yht-ticket-bot)** | **7/24 Otonom Yüksek Hızlı Tren Bilet Tarayıcı & Anlık Telegram Bildirim Sistemi**<br/>Dinamik SPA DOM yapısını Headless Chrome ve Regex ile tarayan, boş koltuk bulunduğunda Telegram bildirimi gönderen ve Paramiko SSH/SFTP ile Linux VPS'e dağıtılan otomasyon motoru. | `Python` `Selenium` `Telegram API` `Paramiko SSH` `Linux VPS` |
+| 📈 **[StockPredictionPro](https://github.com/talha4111/StockPredictionPro)**<br/><sub>[Tencent Cloud Demo](https://www.tencentcloud.com/act/pro/workbuddy-builder-showcase?lang=en#wb-github) · [Glama MCP](https://glama.ai/mcp/servers/talha4111/StockPredictionPro) · [Live App](https://stockpredictionpro-fejhzqeqvphuetsafqnun.streamlit.app)</sub> | **Dual-Engine AI Quant Platform & Read-Only `stdio` MCP Server (`v1.1.0`)**<br/>**1) Crypto (`QuantBot`):** Per-symbol Walk-Forward **XGBoost** & **Optuna** execution on Binance Futures (`CCXT`) using order-book imbalance, funding rate, open interest, and CHOP/ADX filters.<br/>**2) Equities (`web/`):** 11-page Streamlit platform with SEC EDGAR PIT 4-pillar factor scoring, 2,837-event Triple-Barrier AI, Live News Shock Veto, Midas FIFO USD/TRY tax engine, TOTP 2FA + WAF, and 4 annotated **MCP tools** for WorkBuddy, Cline, Cursor & Claude Desktop ([MU Walkthrough](https://github.com/talha4111/StockPredictionPro/blob/main/docs/workbuddy_mu_walkthrough.md)). | `Python` `MCP (stdio)` `XGBoost` `Scikit-Learn` `Streamlit` `QuantConnect` `Docker` `2FA/WAF` |
+| 🛡️ **[TruthGate](https://github.com/talha4111/TruthGate)**<br/><sub>[Architecture Walkthrough](https://github.com/talha4111/TruthGate/blob/main/docs/hallucination_gate_walkthrough.md) · [DEV.to Post](https://dev.to/talha4111/how-i-built-a-3-layer-cicd-quality-gate-to-catch-rag-hallucinations-before-deploy-truthgate-13kh)</sub> | **Enterprise AI / RAG Hallucination Regression & CI/CD Release Gate**<br/>3-layer judge (deterministic numeric-drift detector, PII/prompt-injection shield, sentence-level source faithfulness), zero-dependency Okapi BM25+RRF retriever, A/B Arena (`v1 vs v2` across Gemini/OpenAI/Groq/Ollama), and `exit code 1` PR blocker for GitHub Actions. Benchmarked across 3 regulated suites: e-commerce (`18.63 → 100.00`), banking (`32.46 → 100.00`), and telecom/insurance (`24.79 → 100.00`) with **27/27 Pytest** checks. | `Python` `FastAPI` `Pydantic v2` `LLMOps` `BM25 + RRF` `SQLite` `Docker` `Pytest (27)` `GitHub Actions` |
+| 🤖 **[RoverFleet MAPF](https://github.com/talha4111/rover-fleet-mapf)** | **Zero-Dependency C++20 Multi-Agent Path Finding (MAPF) Engine & Live Telemetry UI**<br/>Benchmarks CBS, Prioritized Space-Time A\*, capability-aware admissible A\* (**78.8% / 4.73× fewer expanded nodes** vs. Dijkstra), and Dijkstra across 5 rover chassis × 9 hazardous terrains with swept-cell ballistic ice-slide collision guards, solar-charging battery routing, raw Winsock2/POSIX HTTP/JSON server, bilingual EN/TR Canvas UI, and **152/152 CTest** checks. | `C++20` `CMake` `CBS / Space-Time A*` `Winsock2 / POSIX` `HTML5 Canvas` `CTest (152)` `GitHub Actions` |
+| 🧠 **[EduBrain-AI](https://github.com/talha4111/EduBrain-AI)** | **Multimodal Hybrid RAG Assistant (BM25 + RRF), Grounding Evaluator & MCP Server**<br/>Converts PDFs, images, and handwritten notes to Markdown via Gemini Vision; fuses ChromaDB semantic retrieval with Okapi BM25 via RRF, adds SHA-256 deduplication, 0–100% grounding & citation-coverage scoring with low-relevance refusal, and exposes 3 tools via a local `stdio` MCP server. | `Python` `Gemini Vision` `ChromaDB` `BM25 + RRF` `MCP` `Streamlit` `Docker` `Pytest` |
+
+<details>
+<summary><strong>📦 More Engineering Projects (6)</strong> — click to expand</summary>
+
+<br/>
+
+| Project | Overview | Core Stack |
+| :--- | :--- | :--- |
+| 🥗 **[Makro Takip (sporproje)](https://github.com/talha4111/sporproje)** | AI Vision athlete nutrition & deterministic macro-gap solver (`solveMacroGap`) offline-first PWA/Android app with Netlify serverless Gemini proxy, Open Food Facts NOVA/Nutri-Score barcode radar, and **43 Vitest** tests. | `React 19` `TypeScript` `Tailwind 4` `Gemini Vision` `Netlify Functions` `Dexie.js` `Capacitor 8` `Vitest (43)` |
+| 📚 **[LingoReader AI (LingoProje)](https://github.com/talha4111/LingoProje)** | Real-time SSE streaming AI language tutor & YouTube Whisper millisecond-aligned karaoke transcript + interactive PDF/story reader. | `Python` `Flask SSE` `OpenAI Whisper` `Gemini 2.5` `JavaScript SPA` `PDF.js` |
+| ⚙️ **[PROLAB1](https://github.com/talha4111/PROLAB1)** | Multi-technician location-aware OS task scheduler comparing SJF, Priority, Round Robin, and a custom load-balancing heuristic (**15.0% faster completion**, **96.76% efficiency**) with deterministic time-travel replay. | `C (C99)` `GCC` `OS Scheduling` `Heuristic Optimization` `State Machine` |
+| 📊 **[Sales Predictor (prolab2)](https://github.com/talha4111/prolab2)** | Pure-Java from-scratch Euclidean PriorityQueue KNN and CART Decision Tree (Gini Impurity) desktop forecasting app without external ML libraries. | `Java 11+` `Java Swing` `Apache POI` `KNN` `CART Decision Tree` `OOP` |
+| 🗄️ **[JSON-to-SQL Converter (prolab3)](https://github.com/talha4111/prolab3)** | Autonomous 9-module desktop normalizer that recursively parses deeply nested schemaless JSON documents into 3NF relational SQLite tables with Primary/Foreign keys. | `Python` `PyQt5` `SQLite` `3NF Normalization` `Recursive Parser` |
+| 🚄 **[TCDD YHT Ticket Bot](https://github.com/talha4111/yht-ticket-bot)** | 24/7 autonomous high-speed rail seat scanner for dynamic SPA DOMs with instant Telegram alerts and Paramiko SSH/SFTP deployment to a Linux VPS. | `Python` `Selenium` `Telegram API` `Paramiko SSH` `Linux VPS` |
+
+</details>
+
+---
+
+### 🛠️ Tech Stack & Engineering Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,ts,js,cpp,c,cmake,java,react,vite,tailwind,fastapi,flask,docker,html,css" alt="Languages & Frameworks" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,scikitlearn,sqlite,postgres,androidstudio,git,github,githubactions,linux" alt="ML, Data & DevOps" />
+</p>
 
 ---
 
